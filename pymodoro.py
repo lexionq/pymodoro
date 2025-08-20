@@ -26,9 +26,9 @@ setCount = int(setCount) if setCount.strip() else 4
 wT,bT,sC = "Work Time","Break Time",0
 
 for sC in range(setCount):
-    countdown(1,wT,sC)
+    countdown(workTime,wT,sC)
     sC += 1
     if sC == 3:
         break
     else:
-        countdown(1,bT,sC) 
+        countdown(breakTime,bT,sC) 
